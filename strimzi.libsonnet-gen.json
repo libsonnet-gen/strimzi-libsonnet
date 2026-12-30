@@ -1,0 +1,12 @@
+{
+  "description": "strimzi jsonnet library",
+  "groups": "strimzi.io",
+  "discover": {
+    "type": "github",
+    "repo": "https://github.com/strimzi/strimzi-kafka-operator",
+    "assets": "strimzi-crds-{tag}.yaml",
+    "versionLimit": 4,
+    "versionPrefix": "",
+    "includeVersions": "^\\d+\\.\\d+\\.\\d+$"
+  }
+}
